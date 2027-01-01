@@ -14,7 +14,7 @@ public class OpenAIChatService {
     private final RestClient restClient;
 
     public OpenAIChatService(
-            @Value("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") String apiKey) {
+            @Value("key") String apiKey) {
 
         this.restClient = RestClient.builder()
                 .baseUrl("https://api.openai.com/v1")
